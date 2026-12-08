@@ -36,7 +36,13 @@
       "description": "berpusat pada angka 8 yang melambangkan keadilan, tanggung jawab, keuangan, dan kepemimpinan. Angka ini menggambarkan pribadi yang menjunjung tinggi kejujuran, memiliki potensi kepemimpinan, serta mengutamakan keseimbangan dalam kehidupan. Angka 21 menunjukkan karakter yang ceria, komunikatif, dan mudah bergaul, sementara angka 5 melambangkan kebebasan dan petualangan, serta angka 11 menggambarkan intuisi dan kepekaan terhadap orang lain. Dalam perjalanan hidup, angka 8 dikaitkan dengan pembelajaran mengenai kedewasaan, pekerjaan, dan keuangan, sedangkan angka 11 melambangkan perkembangan menuju sosok yang mampu menginspirasi dan membimbing orang lain. Pada akhirnya, angka 4 menggambarkan keinginan untuk membangun kehidupan yang stabil, terstruktur, dan penuh ketenangan. Secara keseluruhan, kombinasi ini melambangkan pribadi yang berorientasi pada kesuksesan, keadilan, kemandirian, dan kestabilan hidup.",
       "image": "database/destiny-matrix/8-21-5-11-4.jpg",
       "updatedAt": "2026-12-08T19:10:13.517Z"
+    },
+    "zodiac": {
+      "result": "SUN IN LEO",
+      "description": "Melambangkan identitas dan karakter inti. Leo dikaitkan dengan kepercayaan diri, kreativitas, kemurahan hati, keberanian, dan keinginan untuk mengekspresikan diri. Posisi ini juga diasosiasikan dengan potensi kepemimpinan dan kebanggaan terhadap kemampuan sendiri.",
+      "image": "database/zodiac/sun-in-leo.jpg",
+      "updatedAt": "2026-12-08T19:14:51.003Z"
     }
   },
-  "generatedAt": "2026-12-08T19:10:13.517Z"
+  "generatedAt": "2026-12-08T19:14:51.003Z"
 }
