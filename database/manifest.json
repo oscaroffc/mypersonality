@@ -6,7 +6,13 @@
       "description": "SLI (Sensory Logical Introvert) atau Introvert Sensorik-Logis merupakan tipe kepribadian dalam Socionics yang dikenal dengan kecenderungan praktis, mandiri, tenang, dan analitis. SLI cenderung mengutamakan logika, efisiensi, serta kenyamanan dalam menjalani kehidupan. Mereka biasanya lebih suka memahami sesuatu melalui pengalaman nyata, memperhatikan detail, dan mencari solusi yang sederhana tetapi efektif. SLI menghargai kebebasan pribadi, tidak menyukai tekanan atau aturan yang terlalu mengikat, serta cenderung fleksibel dalam menghadapi perubahan. Mereka juga sering memiliki standar tersendiri terhadap kualitas sesuatu dan lebih memilih membuktikan kemampuan melalui tindakan daripada banyak berbicara.",
       "image": "database/socionics/sli.jpg",
       "updatedAt": "2026-12-08T18:08:42.074Z"
+    },
+    "instinctual-variant": {
+      "result": "Tipe 5 — The Investigator",
+      "description": "Tipe 5 cenderung menyukai kegiatan mengamati, menganalisis, mempelajari, dan mencari informasi sebelum mengambil kesimpulan. Mereka biasanya senang memahami suatu hal secara mendalam, terutama topik yang menarik minat mereka. Mereka menghargai privasi, kemandirian, serta kebebasan untuk mengeksplorasi pemikiran sendiri tanpa banyak gangguan.\nSalah satu ciri khas Tipe 5 adalah dorongan untuk memperoleh pengetahuan dan kompetensi. Mereka sering merasa lebih nyaman ketika memiliki pemahaman yang cukup sebelum menghadapi suatu situasi. Mereka juga cenderung tidak terlalu banyak mengungkapkan pikiran atau perasaan kepada orang lain dan lebih memilih mengamati sebelum terlibat.\nDi sisi lain, Tipe 5 mungkin memiliki kecenderungan terlalu menarik diri, terlalu banyak berpikir, atau mengumpulkan informasi tanpa segera menerapkannya. Mereka juga bisa membutuhkan ruang pribadi yang cukup besar untuk menjaga energi dan konsentrasi.\nMotivasi utama Tipe 5: Memahami dunia, memperoleh pengetahuan, menjadi kompeten, dan mempertahankan kemandirian.\nKetakutan utama: Merasa tidak mampu, tidak memiliki pengetahuan yang cukup, atau kewalahan oleh tuntutan lingkungan.",
+      "image": "database/instinctual-variant/tipe-5-the-investigator.jpg",
+      "updatedAt": "2026-12-08T18:40:51.005Z"
     }
   },
-  "generatedAt": "2026-12-08T18:08:42.074Z"
+  "generatedAt": "2026-12-08T18:40:51.005Z"
 }
