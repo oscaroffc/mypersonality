@@ -42,7 +42,13 @@
       "description": "Melambangkan identitas dan karakter inti. Leo dikaitkan dengan kepercayaan diri, kreativitas, kemurahan hati, keberanian, dan keinginan untuk mengekspresikan diri. Posisi ini juga diasosiasikan dengan potensi kepemimpinan dan kebanggaan terhadap kemampuan sendiri.",
       "image": "database/zodiac/sun-in-leo.jpg",
       "updatedAt": "2026-12-08T19:14:51.003Z"
+    },
+    "shio": {
+      "result": "SAPI",
+      "description": "Sapi\nKepribadian :tekun, dapat diandalkan, kuat, bertekad\nAngka keberuntungan :1, 4\nWarna keberuntungan :putih, kuning, hijau\nBunga keberuntungan :tulip, bunga persik",
+      "image": "database/shio/sapi.jpg",
+      "updatedAt": "2026-12-08T19:16:39.430Z"
     }
   },
-  "generatedAt": "2026-12-08T19:14:51.003Z"
+  "generatedAt": "2026-12-08T19:16:39.430Z"
 }
