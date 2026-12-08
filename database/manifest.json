@@ -24,7 +24,13 @@
       "description": "Life Path 22 digambarkan sebagai pribadi yang memiliki ambisi besar, pemikiran jangka panjang, dan keinginan untuk menciptakan perubahan yang berdampak luas. Mereka cenderung mampu melihat potensi dalam suatu situasi, menyusun perencanaan strategis, serta mengubah ide kompleks menjadi sistem atau hasil yang konkret.\nBakat dan potensinya berkaitan dengan perencanaan strategis makro, kepemimpinan organisasi besar, pengembangan sistem, serta kemampuan melihat peluang di tengah krisis. Namun, tantangan yang mungkin dihadapi adalah ketakutan terhadap kegagalan besar, tekanan untuk memenuhi ekspektasi tinggi, dan kecenderungan terlalu memaksakan diri dalam pekerjaan.",
       "image": "database/life-path/life-path-master-number-22.jpg",
       "updatedAt": "2026-12-08T18:59:37.607Z"
+    },
+    "mbti": {
+      "result": "INTJ",
+      "description": "INTJ memiliki empat fungsi kognitif utama, yaitu Introverted Intuition (Ni), Extraverted Thinking (Te), Introverted Feeling (Fi), dan Extraverted Sensing (Se). Ni merupakan fungsi dominan yang berkaitan dengan kemampuan melihat pola dan kemungkinan masa depan. Te berperan dalam menyusun strategi, mengorganisasi informasi, serta mencari cara paling efektif untuk mencapai tujuan. Fi berkaitan dengan nilai dan prinsip pribadi, sedangkan Se berhubungan dengan kesadaran terhadap lingkungan dan pengalaman langsung.\n\nTipe kepribadian ini sering dikaitkan dengan pola pikir strategis, analitis, mandiri, dan berorientasi pada masa depan. INTJ cenderung menyukai pemahaman mendalam terhadap suatu hal, mencari pola di balik berbagai peristiwa, serta menyusun strategi untuk mencapai tujuan jangka panjang.\n\nDalam hubungan sosial, INTJ biasanya lebih menyukai percakapan yang bermakna dibandingkan basa-basi. Mereka mungkin membutuhkan waktu untuk merasa nyaman dengan orang lain dan cenderung menghargai kemandirian serta ruang pribadi. Meskipun terkadang terlihat pendiam atau sulit ditebak, bukan berarti mereka tidak memiliki emosi atau kepedulian terhadap orang lain.\n\nINTJ juga dapat menghadapi tantangan seperti terlalu banyak menganalisis, memiliki standar yang tinggi, cenderung kritis, atau terkadang kesulitan mengungkapkan perasaan. Mereka juga mungkin merasa kurang nyaman ketika harus menghadapi situasi yang tidak terstruktur atau perubahan mendadak yang tidak sesuai dengan rencana.",
+      "image": "database/mbti/intj.jpg",
+      "updatedAt": "2026-12-08T19:02:41.139Z"
     }
   },
-  "generatedAt": "2026-12-08T18:59:37.607Z"
+  "generatedAt": "2026-12-08T19:02:41.139Z"
 }
