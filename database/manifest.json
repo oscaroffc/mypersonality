@@ -1,4 +1,12 @@
 {
   "version": 1,
-  "results": {}
+  "results": {
+    "socionics": {
+      "result": "SLI",
+      "description": "SLI (Sensory Logical Introvert) atau Introvert Sensorik-Logis merupakan tipe kepribadian dalam Socionics yang dikenal dengan kecenderungan praktis, mandiri, tenang, dan analitis. SLI cenderung mengutamakan logika, efisiensi, serta kenyamanan dalam menjalani kehidupan. Mereka biasanya lebih suka memahami sesuatu melalui pengalaman nyata, memperhatikan detail, dan mencari solusi yang sederhana tetapi efektif. SLI menghargai kebebasan pribadi, tidak menyukai tekanan atau aturan yang terlalu mengikat, serta cenderung fleksibel dalam menghadapi perubahan. Mereka juga sering memiliki standar tersendiri terhadap kualitas sesuatu dan lebih memilih membuktikan kemampuan melalui tindakan daripada banyak berbicara.",
+      "image": "database/socionics/sli.jpg",
+      "updatedAt": "2026-12-08T18:03:16.322Z"
+    }
+  },
+  "generatedAt": "2026-12-08T18:03:16.322Z"
 }
