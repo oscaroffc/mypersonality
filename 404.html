@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="robots" content="noindex" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Opening My Personality Profile…</title>
+  <script>
+    (function () {
+      var path = window.location.pathname || '/';
+      var projectBase = '/my-personality-profile/';
+      var base = '/';
+      var route = path;
+      if (path.indexOf(projectBase) === 0) {
+        base = projectBase;
+        route = '/' + path.slice(projectBase.length).replace(/^\/+|\/+$/g, '');
+      }
+      if (route === '/') {
+        window.location.replace(base);
+      } else {
+        window.location.replace(base + '?p=' + encodeURIComponent(route));
+      }
+    })();
+  </script>
+</head>
+<body>
+  <p>Opening My Personality Profile…</p>
+</body>
+</html>

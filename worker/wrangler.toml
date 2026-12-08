@@ -1,0 +1,13 @@
+name = "my-personality-profile-api"
+main = "index.js"
+compatibility_date = "2026-12-09"
+
+# Replace these values before deploying. They are not secret.
+[vars]
+GITHUB_OWNER = "YOUR_GITHUB_USERNAME"
+GITHUB_REPO = "my-personality-profile"
+GITHUB_BRANCH = "main"
+ALLOWED_ORIGIN = "https://YOUR_GITHUB_USERNAME.github.io"
+
+# Add secrets in Cloudflare, not in this file:
+# GITHUB_TOKEN, ADMIN_PASSWORD, SESSION_SECRET
